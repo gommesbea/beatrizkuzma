@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" width="420" height="560">
+  <defs>
+    <!-- Hand-drawn roughness filter -->
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="4" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="rough-text" x="-3%" y="-3%" width="106%" height="106%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.1" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&amp;family=Libre+Baskerville:ital@0;1&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Off-white background (represents shirt color — remove for final print file) -->
+  <rect width="420" height="560" fill="#F4EFDF"/>
+
+  <!-- ======= TOP BORDER ======= -->
+  <g filter="url(#rough)" stroke="#1A0E06" fill="none">
+    <line x1="32" y1="32" x2="388" y2="32" stroke-width="2.8"/>
+    <line x1="32" y1="38" x2="388" y2="38" stroke-width="0.9"/>
+  </g>
+
+  <!-- ======= "DO TREINO" MAIN TITLE TOP ======= -->
+  <text
+    x="210" y="78"
+    font-family="'Playfair Display', 'Times New Roman', Georgia, serif"
+    font-size="58"
+    font-weight="900"
+    fill="#1A0E06"
+    text-anchor="middle"
+    letter-spacing="3"
+    filter="url(#rough-text)">DO TREINO</text>
+
+  <!-- Top ornament -->
+  <text x="210" y="100" font-family="Georgia, serif" font-size="13" fill="#1A0E06" text-anchor="middle">&#x2015;&#x2015;&#x2015; &#x2736; &#x2015;&#x2015;&#x2015;</text>
+
+  <!-- ======= WOMAN IN TREE POSE — gestural, expressive illustration ======= -->
+  <g stroke="#1A0E06" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)">
+
+    <!-- HEAD — slightly tilted, oval -->
+    <path d="M213 128 Q195 122 188 133 Q180 147 186 163 Q193 176 207 175 Q222 173 228 160 Q234 145 225 133 Q220 126 213 128Z" stroke-width="2.4"/>
+
+    <!-- HAIR — flowing to the left, gestural and expressive -->
+    <path d="M188 136 Q180 122 187 110 Q196 98 212 99 Q227 101 232 114 Q237 126 228 136" stroke-width="2.2"/>
+    <path d="M188 136 Q176 140 172 155 Q170 165 175 172" stroke-width="1.9"/>
+    <path d="M190 110 Q186 98 178 92 Q172 90 170 96" stroke-width="1.6"/>
+    <path d="M200 100 Q197 88 200 82" stroke-width="1.4"/>
+
+    <!-- NECK -->
+    <path d="M204 176 Q206 186 207 196" stroke-width="2"/>
+
+    <!-- COLLARBONES / SHOULDER LINE -->
+    <path d="M182 198 Q206 204 228 198" stroke-width="1.9"/>
+
+    <!-- TORSO — subtle suggestion of body shape -->
+    <path d="M190 200 Q187 228 189 262" stroke-width="2.2"/>
+    <path d="M220 200 Q223 228 221 262" stroke-width="2.2"/>
+
+    <!-- CENTER BODY LINE — subtle, editorial -->
+    <path d="M205 204 Q205 235 205 262" stroke-width="0.9" stroke-dasharray="3,4"/>
+
+    <!-- LEFT ARM — raised up and outward (tree pose) -->
+    <path d="M182 205 Q166 188 157 166 Q150 146 155 126 Q158 114 163 108" stroke-width="2.2"/>
+    <!-- Left hand -->
+    <path d="M163 108 Q156 100 161 93 Q167 90 170 98 Q168 107 163 108Z" stroke-width="1.7"/>
+
+    <!-- RIGHT ARM — raised up and outward -->
+    <path d="M228 205 Q244 188 253 166 Q260 146 255 126 Q252 114 247 108" stroke-width="2.2"/>
+    <!-- Right hand -->
+    <path d="M247 108 Q254 100 249 93 Q243 90 240 98 Q242 107 247 108Z" stroke-width="1.7"/>
+
+    <!-- SMALL DECORATIVE MARKS near hands (vintage editorial touch) -->
+    <path d="M148 122 Q145 118 150 116" stroke-width="1.2"/>
+    <path d="M262 122 Q265 118 260 116" stroke-width="1.2"/>
+
+    <!-- HIPS -->
+    <path d="M189 262 Q205 267 221 262" stroke-width="1.9"/>
+
+    <!-- STANDING LEG (right) — long, grounded, straight -->
+    <path d="M221 265 Q226 295 225 330 Q224 358 222 385" stroke-width="2.4"/>
+    <!-- Right ankle and foot -->
+    <path d="M222 385 Q216 393 228 396 Q235 394 230 385" stroke-width="1.9"/>
+
+    <!-- BENT LEG (left) — tree pose, knee opens to the left -->
+    <path d="M189 265 Q178 285 174 305 Q172 322 182 338 Q192 350 207 348" stroke-width="2.2"/>
+    <!-- Foot resting against right leg -->
+    <path d="M207 348 Q218 352 222 342 Q222 335 215 336" stroke-width="1.9"/>
+    <!-- Knee pointing out — editorial detail -->
+    <path d="M174 310 Q164 315 168 328" stroke-width="1.6"/>
+
+    <!-- EXPRESSIVE MOTION LINES (very subtle, vintage zine detail) -->
+    <path d="M242 148 Q250 152 248 160" stroke-width="1" stroke-dasharray="2,3"/>
+    <path d="M168 148 Q160 152 162 160" stroke-width="1" stroke-dasharray="2,3"/>
+
+    <!-- SMALL STARS / ORNAMENTS floating around figure -->
+    <path d="M138 196 L140 190 L142 196 L148 196 L143 200 L145 207 L140 203 L135 207 L137 200 L132 196Z" stroke-width="1.2" fill="#1A0E06"/>
+    <path d="M272 196 L274 190 L276 196 L282 196 L277 200 L279 207 L274 203 L269 207 L271 200 L266 196Z" stroke-width="1.2" fill="#1A0E06"/>
+
+    <!-- Small circle ornaments -->
+    <circle cx="148" cy="320" r="3.5" stroke-width="1.4"/>
+    <circle cx="268" cy="295" r="2.8" stroke-width="1.4"/>
+    <circle cx="255" cy="340" r="2" stroke-width="1.2"/>
+
+  </g>
+
+  <!-- ======= BOTTOM ORNAMENT ======= -->
+  <text x="210" y="418" font-family="Georgia, serif" font-size="13" fill="#1A0E06" text-anchor="middle">&#x2736; &#x2736; &#x2736;</text>
+
+  <!-- ======= "AO CAFÉ" MAIN TITLE BOTTOM ======= -->
+  <text
+    x="210" y="466"
+    font-family="'Playfair Display', 'Times New Roman', Georgia, serif"
+    font-size="58"
+    font-weight="900"
+    fill="#1A0E06"
+    text-anchor="middle"
+    letter-spacing="3"
+    filter="url(#rough-text)">AO CAF&#xC9;</text>
+
+  <!-- Italic script subtitle -->
+  <text
+    x="210" y="490"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="14"
+    font-style="italic"
+    fill="#1A0E06"
+    text-anchor="middle"
+    letter-spacing="1.5">sem trocar de roupa</text>
+
+  <!-- Thin divider -->
+  <line x1="100" y1="505" x2="320" y2="505" stroke="#1A0E06" stroke-width="0.8"/>
+
+  <!-- ======= ATLERA SIGNATURE — discreta ======= -->
+  <text
+    x="210" y="525"
+    font-family="'Times New Roman', Georgia, serif"
+    font-size="11"
+    fill="#1A0E06"
+    text-anchor="middle"
+    letter-spacing="9">ATLERA</text>
+
+  <!-- ======= BOTTOM BORDER ======= -->
+  <g filter="url(#rough)" stroke="#1A0E06" fill="none">
+    <line x1="32" y1="540" x2="388" y2="540" stroke-width="0.9"/>
+    <line x1="32" y1="546" x2="388" y2="546" stroke-width="2.8"/>
+  </g>
+
+</svg>
